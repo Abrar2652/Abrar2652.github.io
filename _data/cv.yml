@@ -97,7 +97,7 @@
   type: map
   contents:
     - name: Programming
-      value: Python, C/C++, R, Kotlin, SQL, SAS, Data Structure and Algorithm, Object Orient Programming
+      value: Python, C/C++, R, Kotlin, SQL, SAS, Data Structure and Algorithm, Object-Oriented Programming
     - name: AI
       value: TensorFlow, PyTorch, Keras, scikit-learn, spaCy, scipy, Transformers, XAI, NLP, DASK, IBM Watson, crepes, MAPIE, Orange
     - name: Analysis

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I successfully defended my B.Sc. undergrad thesis! Thesis Title: "Supply Chain Backorder Prediction Using Interpretable Hybrid Quantum-Classical Neural Network" published in Nature Scientific Reports). upervised By: Dr. Md. Saiful Islam, Associate Professor
+I successfully defended my B.Sc. undergrad thesis! Thesis Title: "Supply Chain Backorder Prediction Using Interpretable Hybrid Quantum-Classical Neural Network" published in Nature Scientific Reports). supervised By: Dr. Md. Saiful Islam, Associate Professor

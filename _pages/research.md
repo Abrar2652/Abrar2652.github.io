@@ -371,7 +371,7 @@ Association for Computing Machinery
 <br>
 
 
-| USC CS Undergraduate Mentorship Program (Fall 2025) | Oct 2024 - Present |
+| USC CS Undergraduate Mentorship Program (Fall 2025) | Oct 2025 - Feb 2026 |
 |:--------------------------|--------------------------|
 | Graduate Mentor | Area: General AI/Machine Learning (theoretical/applied) |
 | ■ Mentoring 2 undergraduate CS students at USC on research preparation, course planning, and pathways to graduate study through recurring one-on-one advising |

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-The 'Team Aurora' lead by me got Global Nomination in NASA Space Apps Challenge 2023!
+The 'Team Aurora' led by me got Global Nomination in NASA Space Apps Challenge 2023!
